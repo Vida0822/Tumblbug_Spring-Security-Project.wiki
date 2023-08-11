@@ -108,7 +108,8 @@ public List<ProjectCard> getCardList_manager(String searchCondition) {
 <div markdown="1">
 
 
-
+<img width="500" alt="관리자page" src="https://github.com/Vida0822/Tumblbug_Spring-Security-Project/assets/132312673/2ccb8e65-c0fe-4619-9891-51049f6db2a2">
+<img width="500" alt="관리자page2" src="https://github.com/Vida0822/Tumblbug_Spring-Security-Project/assets/132312673/0e913354-759c-4b3d-b759-d08aee4b1970">
 
 
 
