@@ -2,6 +2,11 @@
 
 # 📌 관리자 Page
 
+* 로그인 후 관리자 페이지 접속 시 '심사 요청' 중인 프로젝트 목록 출력 
+* 승인된 프로젝트 목록과 반려된 프로젝트 목록 조회 가능
+* 프로젝트 제목 클릭시 상세정보를 볼 수 있는 페이지로 이동
+* 각 프로젝트마다 승인, 반려 버튼이 있다.
+
 ### ✔️ 상태별 프로젝트 목록조회  
 
 ### 💻 code
@@ -108,7 +113,7 @@ public List<ProjectCard> getCardList_manager(String searchCondition) {
 <div markdown="1">
 
 
-<img width="800" alt="관리자page" src="https://github.com/Vida0822/Tumblbug_Spring-Security-Project/assets/132312673/2ccb8e65-c0fe-4619-9891-51049f6db2a2">
+<img width="600" alt="관리자page" src="https://github.com/Vida0822/Tumblbug_Spring-Security-Project/assets/132312673/2ccb8e65-c0fe-4619-9891-51049f6db2a2">
 
 
 
@@ -120,6 +125,9 @@ public List<ProjectCard> getCardList_manager(String searchCondition) {
 <hr>
 
 ### ✔️ 프로젝트 심사 
+* 각 프로젝트의 승인/반려 여부를 비동기적으로 처리한다. 
+* setTimeout() 함수를 사용해 처리되는 동안 '처리 중...' 텍스트를 버튼에 출력한다. 
+* 승인, 반려 성공시 각 버튼에 css 효과와 함께 '승인됨', '반려됨'을 출력한다. 
 
 ### 💻 code
 
@@ -266,7 +274,7 @@ public int examine(String pro_cd, boolean approved) {
 <div markdown="1">
 
 <br>
-<img width="800" alt="심사" src="https://github.com/Vida0822/Tumblbug_Spring-Security-Project/assets/132312673/66b269f7-1467-466a-98e0-6911860beb99">
+<img width="600" alt="심사" src="https://github.com/Vida0822/Tumblbug_Spring-Security-Project/assets/132312673/66b269f7-1467-466a-98e0-6911860beb99">
 
 
 </div>
@@ -275,4 +283,4 @@ public int examine(String pro_cd, boolean approved) {
 
 <hr>
 
-### 
+ 
